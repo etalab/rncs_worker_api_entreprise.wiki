@@ -9,8 +9,6 @@ Quels sont les cas où le triplet (code greffe, siren, numéro de gestion) n'est
 Ex: Le cas décrit ci-dessus est rencontré pour le siren 413156795 chez les greffes numéro 401 et 2104 (fichiers 0401_S1_20170504_1_PM.csv et 2104_S1_20170504_1_PM.csv).
 Quel est le bon enregistrement à prendre en compte ? A chacun de ces deux dossiers sont rattachés des établissements : nous avons donc des établissements rattachés à une même société, dans des greffes différentes, sous des numéros de dossier différent. Quelles sont les règles sous-jacentes à ce comportement ? Peut-on enregistrer des établissements, des représentants chez un greffe différent de celui où a été immatriculée la société ? Si oui, un nouveau dossier est-il créé chez le deuxième greffe (il se pourrait que ce soit le cas dans notre situation décrite ci-dessus) ? 
 
-* A quoi correspond l'ID établissement ? Peut-on le rapprocher au numéro siret ?
-
 * Qu'est-ce que le type d'inscription (principale ou secondaire) d'une personne morale ou physique ?
 
 * Même couple (siren, numéro de gestion) chez deux greffes différents.
@@ -35,5 +33,13 @@ Qu'est-ce exactement que le greffe principal ? De ce que nous comprenons, le gre
 
 Est-il possible que les greffes secondaires mettent à jour les données de la personne morale ou physique ? Ou bien le greffe principal est-il garant de ces informations ? Plus concrètement, existe-il des cas ou un fichier de stock "_PM.csv" ou "_PP.csv" d'un greffe secondaire d'une personne morale ou physique possède des informations plus à jour sur celle-ci que celles mises à disposition dans le fichier stock de son greffe principal.
 
-Qu'est-ce qui est considéré comme une immatriculation ? L'enregistrement d'un nouvel établissement dans un autre greffe engendre-t-il une nouvelle immatriculation ?
+Qu'est-ce qui est considéré comme une immatriculation ? L'enregistrement d'un nouvel établissement dans un autre greffe engendre-t-il une nouvelle immatriculation ? Quels sont les cas usuels nécessitant une nouvelle immatriculation ? 
+
+#### Modification relatives aux dossiers personnes physiques ou personnes morales 
+
+"Dans le cas de changement de numéro de gestion avec changement de forme juridique (changement de statut), l’ancien dossier est conservé (non radié)."
+
+Dans ce cas précis, de quelle manière identifier le dossier le plus récent ? Sur quelle date peut-on se référer avec le plus de certitude : la date d'immatriculation, la date de l'évènement, ... ? Est-il envisageable qu'une mise à jour (dans un flux quotidien) soit réalisée sur l'ancien dossier ?
+
+
 

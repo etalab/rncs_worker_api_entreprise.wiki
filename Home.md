@@ -15,3 +15,16 @@ Quel est le bon enregistrement à prendre en compte ? A chacun de ces deux dossi
 
 * Même couple (siren, numéro de gestion) chez deux greffes différents.
 Ex : Siren 300571049, numéro gestion 2005B00051, greffe 8401 et 8701.
+
+### Mise à disposition des flux quotidiens 
+
+"Il est possible que certains jours, certains greffes n’envoient pas de données, ou bien que certains greffes envoient plusieurs flux de données par jour."
+
+Dans le cas de plusieurs de données par jour, comment ces flux sont-ils transmis par l'INPI ? D'un seul bloc : l'ensemble des flux de données sont disponibles sur le FTP (par exemple en fin de journée) ou bien les flux sont-ils mis à disposition au compte goutte ?
+
+"Les informations sont transmises par chacun des greffes, elles ne sont donc pas consolidées au niveau du greffe principal de la personne morale ou physique."
+
+Qu'est-ce exactement que le greffe principal ? De ce que nous comprenons, le greffe principal serait le greffe où s'enregistre la société, et les greffes secondaires ceux où sont enregistrés différents établissements par exemple. 
+
+* Cette information est-elle contenue dans la colonne "Type d'inscription" des fichiers personnes morales et physiques ?
+* Chez les greffes secondaires, les données de la personne morale ou physique semblent dupliquées (ie un nouvel enregistrement pour un siren existant, avec un nouveau numéro de gestion chez le greffe "secondaire"). Comment choisir l'enregistrement "le plus à jour" ? Est-il possible que les données d'une personne morale ou physique soient mises à jour chez un greffe secondaire ? Ou bien peut-on considérer que le greffe principal est le garant de ces informations ?

@@ -29,7 +29,7 @@ La qualité d'un représentant est donc utilisée pour identifier le représenta
 D'après la documentation : _... si un identifiant de
 représentant du flux (rep_nouveau_modifie_EVT.csv) ne trouve pas son équivalent dans le stock, il faudra le créer (nouveau représentant)_ 
 
-Dès que la donnée à mettre à jour est introuvable, on doit donc la créer. Dans le cas décrit plus haut, comment différencier une mise à jour d'une création ?
+Dès que la donnée à mettre à jour est introuvable, on devrait donc la créer par précaution... Dans le cas décrit plus haut, comment différencier une mise à jour d'une création ?
 
-La question ne se poserait pas si tout les établissements créés étaient fournis dans les fichiers "*_5_rep.csv" *sachant que ce processus est déjà en place*. Même remarque pour les établissements.
+La question ne se poserait pas si tout les établissements créés étaient fournis dans les fichiers "*_5_rep.csv" **sachant que ce processus est déjà en place**. Même remarque pour les établissements.
 

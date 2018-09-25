@@ -10,7 +10,7 @@ Comment consolider de tels dossiers ?
 
 ### Plusieurs dossiers impactés par une même mise à jour
 
-Lors de l'intégration des mises à jours quotidiennes, il arrive que plusieurs dossiers soient éligibles pour une même mise à jour. Voici les clés primaires utilisées pour identifier les dossiers à mettre à jour en fonction pour chaque type de fichier: 
+Lors de l'intégration des mises à jours quotidiennes, il arrive que plusieurs dossiers soient éligibles pour une même mise à jour. Voici les clés primaires utilisées pour identifier les dossiers à mettre à jour pour chaque type de fichier: 
 * PM_EVT (code_greffe, numero_gestion) 
 * PP_EVT (code_greffe, numero_gestion) 
 * rep_nouveau_modifie_EVT (code_greffe, numero_gestion, id_representant, qualite) 

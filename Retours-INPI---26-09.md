@@ -13,3 +13,13 @@ Comment consolider de tels dossiers ?
 Lors de l'intégration des mises à jours quotidiennes, il arrive que plusieurs dossiers soient éligibles pour une même mise à jour. Voici les clés primaires utilisées pour identifier les dossiers à mettre à jour en fonction pour chaque type de fichier: 
 * PM_EVT (code_greffe, numero_gestion) 
 * PP_EVT (code_greffe, numero_gestion) 
+* rep_nouveau_modifie_EVT (code_greffe, numero_gestion, id_representant, qualite) 
+* rep_partant_EVT (code_greffe, numero_gestion, id_representant, qualite) 
+* ets_nouveau_modifie_EVT (code_greffe, numero_gestion, id_etablissement) 
+* ets_supprime_EVT (code_greffe, numero_gestion, id_etablissement)
+
+Est-ce là les bons champs à utiliser comme clés pour identifier les dossiers à mettre à jour ?
+
+#### Mise à jour de la qualité d'un représentant 
+
+D'après la documentation : _Chaque représentant d’un même siren aura un ID différent. En règle générale, un même représentant ayant 2 qualités différentes aura le même ID (autant de lignes que de qualités actives associées au même ID)._ 

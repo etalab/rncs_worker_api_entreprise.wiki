@@ -23,3 +23,13 @@ Est-ce là les bons champs à utiliser comme clés pour identifier les dossiers 
 #### Mise à jour de la qualité d'un représentant 
 
 D'après la documentation : _Chaque représentant d’un même siren aura un ID différent. En règle générale, un même représentant ayant 2 qualités différentes aura le même ID (autant de lignes que de qualités actives associées au même ID)._ 
+
+La qualité d'un représentant est donc utilisée pour identifier le représentant à mettre à jour. Comment est mise à jour la qualité d'un représentant ? Si la valeur est mise à jour comme les autres il n'est plus possible d'identifier le bon représentant à mettre à jour.
+
+D'après la documentation : _... si un identifiant de
+représentant du flux (rep_nouveau_modifie_EVT.csv) ne trouve pas son équivalent dans le stock, il faudra le créer (nouveau représentant)_ 
+
+Dès que la donnée à mettre à jour est introuvable, on doit donc la créer. Dans le cas décrit plus haut, comment différencier une mise à jour d'une création ?
+
+La question ne se poserait pas si tout les établissements créés étaient fournis dans les fichiers "*_5_rep.csv" *sachant que ce processus est déjà en place*. Même remarque pour les établissements.
+

@@ -16,7 +16,7 @@ Lors de l'intégration des flux quotidiens de mise à jour des dossiers personne
 
 Exemples non exhaustifs disponibles dans le fichier en pièce jointe : voir les parties "PM/PP manquantes dans le stock". Les dossiers qui y sont listés sont introuvables dans le stock et dans les fichiers de mise à jour précédent.
 
-#### Mise à jour de la qualité d'un représentant 
+### Mise à jour de la qualité d'un représentant 
 
 D'après la documentation : _Chaque représentant d’un même siren aura un ID différent. En règle générale, un même représentant ayant 2 qualités différentes aura le même ID (autant de lignes que de qualités actives associées au même ID)._ 
 

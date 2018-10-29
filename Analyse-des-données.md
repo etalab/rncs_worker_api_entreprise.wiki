@@ -98,7 +98,7 @@ order by siren
 
 # Etablissements sièges SIE (ou SEP)
 ## SIRENs ayant plusieurs sièges
-**4 540 sur toute la base**, liste complète en pièce jointe.
+**4 540 sur toute la base**, liste complète sur demande ;)
 
 ``` SQL
 select e1.siren, count(*)
@@ -151,7 +151,7 @@ and e1.code_greffe = '7601'
 # Etablissements principaux PRI (ou SIE)
 ## SIRENs ayant plusieurs établissements principaux
 
-**Environ 10 000 sur toute la base**, liste complète en pièce jointe.
+**Environ 10 000 sur toute la base**, liste complète sur demande ;)
 Parfois dans le même greffe.
 
 ``` SQL
@@ -245,7 +245,7 @@ order by siren;
 
 # SIRENs sans établissement principal ni siège
 
-**186 sur le greffe 7601, et 50 000 sur la base**
+**186 sur le greffe 7601, et 50 000 sur la base**, liste complète sur demande ;)
 
 ``` SQL
 select e1.siren, e1.type_etablissement, e1.code_greffe

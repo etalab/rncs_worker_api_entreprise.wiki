@@ -7,3 +7,8 @@ Le changement de président a été fait début 2018
 
 #### SATURNE CONSULTING (828 277 871)
 Le greffe principal est Versailles au lieu de Rennes (même si indiqué radié a Versailles)
+
+#### MC CONSEIL (490 817 384)
+Cette entreprise est radiée depuis 2007 et absente du RNCS.
+
+TODO: trouver d'autres sirens fermées mais dont aucune info ne permet de le deviner sur le RNCS

@@ -1,2 +1,0 @@
-#### Codeurs en liberté : 821 611 431
-KBis dit que "Bouilleaud Nicolas Sylvain Jacques Michel" est le président et dans le RNCS on a "GRÄBENER Robert Gregor Tristram". Le changement de président a été fait début 2018 la base date du 2 novembre 2018

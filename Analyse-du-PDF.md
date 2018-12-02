@@ -69,7 +69,8 @@ Durée PM = duree_pm + date_immat - 4 jours ?!
 
 Est-ce lié à la date d'immatriculation d'une autre inscription ?
 
-Trouvé 2 inscriptions avec date début activité *avant* la date d'immatriculation et 2 inscriptions secondaires avec une date d'immatriculation *avant* (*5 ans* et l'autre 6 mois) ce qui est marqué sur le Kbis...
+Trouvé 2 inscriptions avec date début activité **avant** la date d'immatriculation.
+Et 2 inscriptions secondaires avec une date d'immatriculation **avant** ce qui est marqué sur le Kbis... (**5 ans** et l'autre 6 mois)
 
 Du coup d'où sort cette "Durée" ? Calcul incompréhensible
 

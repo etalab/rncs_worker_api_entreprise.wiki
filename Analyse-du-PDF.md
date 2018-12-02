@@ -7,18 +7,18 @@ Exemple : transfert de greffe par exemple on a pas le greffe d'origine, ou parfo
 
 # Entreprises avec 2 dossiers principaux (+15 000 cas)
 
-Un seul exemple (pour le moment) 538552407 où on a obtenu un Kbis, sur le `numero_gestion` le plus récent (2017B16755 > 2011XXXXX) et pas sur la date d'immatriculation qui est nulle sur le nouveau dossier.
+Un seul exemple (pour le moment) 538552407 où on a obtenu un Kbis. Le `numero_gestion` indiqué est le plus récent (2017B16755 > 2011XXXXX). Ça ne semble pas basé sur la date d'immatriculation qui est nulle sur le nouveau dossier.
 
 Ça a l'air périlleux comme tentative surtout "juste pour 15 000" dossiers. Analyse possible de la solution pour chacun des 15 000 cas pour garantir que c'est fiable et fonctionnel.
 
 # sections possibles à ajouter facilement
 Facile mais champs manquants : 
 
-- radiation : Motif (manquant), date et observations correspondantes
+- radiation : Motif (manquant), date et observations correspondantes (par regex sur 'radiation')
 
 Le contenu serait la liste des observations basé sur une regex simple :
 
-- société résultant d'une fusion ou d'une scission (regex: fusion / scission?!)
+- société résultant d'une fusion ou d'une scission (regex: fusion et/ou scission?!)
 - DISSOLUTION OU DECISION PRONONCANT LA NULLITE (regex: dissolution)
 
 # Capital

@@ -77,7 +77,7 @@ Du coup d'où sort cette "Durée" ? Calcul incompréhensible
 ## 712029990
 Aucun établissement principal dans l'inscription principale
 
-Car cette entreprise est radiée, donc ça ne devrait pas gêner la création du PDF ou l'API. 
+On renvoie une erreur 500, car cette entreprise est radiée, donc ça ne devrait pas gêner la création du PDF ou l'API. 
 
 Et dans la section "établissement principal" il y a uniquement `dossier_entreprise.date_cessation_activité`
 

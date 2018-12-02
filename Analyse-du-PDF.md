@@ -12,14 +12,18 @@ Un seul exemple (pour le moment) 538552407 où on a obtenu un Kbis, sur le `nume
 Ça a l'air périlleux comme tentative surtout "juste pour 15 000" dossiers. Analyse possible de la solution pour chacun des 15 000 cas pour garantir que c'est fiable et fonctionnel.
 
 # sections possibles à ajouter facilement
-Classique : 
+Facile mais champs manquants : 
 
-- radiation
+- radiation : Motif (manquant), date et observations correspondantes
 
 Le contenu serait la liste des observations basé sur une regex simple :
 
 - société résultant d'une fusion ou d'une scission (regex: fusion / scission?!)
 - DISSOLUTION OU DECISION PRONONCANT LA NULLITE (regex: dissolution)
+
+# Capital
+
+Sous le capital il semble y avoir la liste des observations contenant la regex 'capital' ajoute-t-on cette information ?
 
 # Siren ayant des écarts significatifs
 ## 347859977

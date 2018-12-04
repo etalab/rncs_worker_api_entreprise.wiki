@@ -10,7 +10,7 @@ Certains champs *obligatoires* semblent absents de tous les fichiers :
 - Numéro de gestion : 2015A00865
 
 Ces deux entreprises semblent être la même. Qu'est-ce que ça signifie ?
-Chez l'INSEE 814846226 redirige automatiquement vers 414552406 sans aucune information relatives à 814846226. 814846226 n'existe dans aucun fichier de stock de l'INSEE, il nous manque des infos.
+Chez l'INSEE 814846226 redirige automatiquement (code 301) vers 414552406 sans aucune information relatives à 814846226. 814846226 n'existe dans aucun fichier de stock de l'INSEE, il nous manque des infos.
 
 ### Documentation
 Que veut dire cette phrase p49 : 

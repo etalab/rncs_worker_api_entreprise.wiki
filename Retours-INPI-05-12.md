@@ -1,11 +1,11 @@
-# Entreprises avec 2 dossiers principaux (+15 000 cas)
+## Entreprises avec 2 dossiers principaux (+15 000 cas)
 Exemple : 538552407
 
 Le numéro de gestion indiqué sur le Kbis est le "plus récent" (2017B16755 > 2011XXXXX). Ça ne semble pas basé sur la date d'immatriculation qui est nulle sur le nouveau dossier.
 
 **Est-ce une règle pour trouver l'établissement principal quand il y en a plusieurs ?**
 
-# Adresse du siège incomplète
+## Adresse du siège incomplète
 Exemple : 390577948
 
 L'adresse du siège est incomplète, le Kbis contient une adresse au pays bas que nous n'avons pas en base.

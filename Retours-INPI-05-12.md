@@ -1,11 +1,3 @@
-## Cohérence de données
-- Stock du greffe : 9761
-- Sirens : 814846226 et 414552406
-- Numéro de gestion : 2015A00865
-
-Ces deux entreprises semblent être la même. Qu'est-ce que ça signifie ?
-Chez l'INSEE 814846226 redirige automatiquement (code 301) vers 414552406 sans aucune information relatives à 814846226. 814846226 n'existe dans aucun fichier de stock de l'INSEE, il nous manque des infos.
-
 ## Entreprises avec 2 dossiers principaux (+15 000 cas)
 Exemple : 538552407
 

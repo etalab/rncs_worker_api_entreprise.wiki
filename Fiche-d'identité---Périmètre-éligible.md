@@ -39,3 +39,47 @@ left join (select * from dossiers_entreprises where type_inscription = 'P') dp
 on ds.siren = dp.siren 
 where dp.siren is null;
 ```
+
+## Quelques vues SQL utiles à l'étude 
+
+#### Les dossiers d'immatriculation principale unique par siren 
+
+```sql 
+create view dossiers_simples as 
+select * 
+from dossiers_entreprises de 
+where de.siren in (select siren from dossiers_entreprises group by siren, type_inscription having count(numero_gestion) = 1 and type_inscription = 'P') 
+and type_inscription = 'P';
+```
+
+#### Etablissements type siège
+
+```sql 
+create view etablissements_sie as 
+select * from etablissements
+where type_etablissement = 'SIE' or type_etablissement = 'SEP';
+```
+
+#### Etablissements type principal
+
+```sql 
+create view etablissements_pri as 
+select * from etablissements
+where type_etablissement = 'PRI' or type_etablissement = 'SEP';
+```
+
+## Identification de l'établissement siège 
+
+Parmis les numéros siren dont une seule immatriculation principale est enregistrée en base de données nous avons une proportion de dossiers avec de multiples établissements siège ou de multiples établissements principaux (0.9%)
+
+```sql 
+(select distinct sim.siren 
+from dossiers_simples sim 
+inner join (select siren, count(id_etablissement) from etablissement_pri group by siren having count(id_etablissement) <> 1) ets 
+on sim.siren = ets.siren) 
+union 
+(select distinct sim.siren 
+from dossiers_simples sim 
+inner join (select siren, count(id_etablissement) from etablissement_sie group by siren having count(id_etablissement) <> 1) ets 
+on sim.siren = ets.siren);
+```

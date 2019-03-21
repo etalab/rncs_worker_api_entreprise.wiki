@@ -11,7 +11,10 @@ Premièrement, il faut identifier le greffe de l'immatriculation principale de l
 On compte environ 97,7% de numéros siren avec une seule immatriculation principale
 
 ```sql 
-select siren, count(numero_gestion) from dossiers_entreprises group by siren, type_inscription having count(numero_gestion) = 1 and type_inscription = 'P';
+select siren, count(numero_gestion) 
+from dossiers_entreprises 
+group by siren, type_inscription 
+having count(numero_gestion) = 1 and type_inscription = 'P';
 ``` 
 
 #### Numéros siren avec plus d'une immatriculation principale
@@ -19,7 +22,10 @@ select siren, count(numero_gestion) from dossiers_entreprises group by siren, ty
 On compte environ 1.5% de numéros siren avec de multiples immatriculations principales
 
 ```sql 
-select siren, count(numero_gestion) from dossiers_entreprises group by siren, type_inscription having count(numero_gestion) > 1 and type_inscription = 'P';
+select siren, count(numero_gestion) 
+from dossiers_entreprises 
+group by siren, type_inscription 
+having count(numero_gestion) > 1 and type_inscription = 'P';
 ```
 
 #### Numéros siren avec immatriculations secondaires uniquement
@@ -27,5 +33,9 @@ select siren, count(numero_gestion) from dossiers_entreprises group by siren, ty
 On compte environ 0,8% de numéros siren avec immatriculations secondaires uniquement.
 
 ```sql 
-select ds.siren, dp.siren from (select * from dossiers_entreprises where type_inscription = 'S') ds left join (select * from dossiers_entreprises where type_inscription = 'P') dp on ds.siren = dp.siren where dp.siren is null;
+select ds.siren, dp.siren 
+from (select * from dossiers_entreprises where type_inscription = 'S') ds 
+left join (select * from dossiers_entreprises where type_inscription = 'P') dp 
+on ds.siren = dp.siren 
+where dp.siren is null;
 ```

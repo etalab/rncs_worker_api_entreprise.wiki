@@ -42,7 +42,3 @@ Qu'est-ce qui est considéré comme une immatriculation ? L'enregistrement d'un 
 "Dans le cas de changement de numéro de gestion avec changement de forme juridique (changement de statut), l’ancien dossier est conservé (non radié)."
 
 Dans ce cas précis, de quelle manière identifier le dossier le plus récent ? Sur quelle date peut-on se référer avec le plus de certitude : la date d'immatriculation, la date de l'évènement, ... ? Est-il envisageable qu'une mise à jour (dans un flux quotidien) soit réalisée sur l'ancien dossier ?
-
-# KBis
-
-[Exemples de Kbis](kbis) pour comparer avec nos données actuellement importées.
